@@ -1,17 +1,24 @@
 public class Question {
     private int id;
-    private String opt1,opt2,opt3,opt4,ans;
+    private String que,opt1,opt2,opt3,opt4,ans;
 
     
 
 
-    public Question(int id, String opt1, String opt2, String opt3, String opt4, String ans) {
+    public Question(int id, String que,String opt1, String opt2, String opt3, String opt4, String ans) {
         this.id = id;
+        this.que=que;
         this.opt1 = opt1;
         this.opt2 = opt2;
         this.opt3 = opt3;
         this.opt4 = opt4;
         this.ans = ans;
+    }
+    public void setQue(String que){
+        this.que=que;
+    }
+    public String getQue(){
+        return this.que;
     }
     public int getId() {
         return id;
@@ -50,5 +57,12 @@ public class Question {
         this.ans = ans;
     }
 
+    public void displayQuestion(){
+        System.out.println(this.id+". "+this.que);
+        System.out.println("a. "+this.opt1);
+        System.out.println("b. "+this.opt2);
+        System.out.println("c. "+this.opt3);
+        System.out.println("d. "+this.opt4);
+    }
     
 }
